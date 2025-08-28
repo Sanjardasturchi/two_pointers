@@ -9,7 +9,6 @@ public class Main {
 
         int uniqueCount = removeDuplicates(nums);
 
-
         int[] result = Arrays.copyOf(nums, uniqueCount);
         System.out.println("Результат: " + Arrays.toString(result));
     }
@@ -25,7 +24,6 @@ public class Main {
                 index++;
             }
         }
-
 
         for (int i = index; i < nums.length; i++) {
             nums[i] = 0;
